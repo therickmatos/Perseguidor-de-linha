@@ -106,7 +106,7 @@ O projeto da v4 está em `hardware/placa_base/ProPrj_RUSH - Dreamcast - v4_2026-
 
 ![Placa base v4, desenhada a partir do Gerber enviado à JLC (cores ilustrativas). A face de baixo aparece como vista por baixo: J3 deitado na borda de trás, J5 (ICSP), D1 e os resistores R20 a R22 do Bluetooth.](figuras/placa_base_v4.png)
 
-> **Pendente:** conferir a medida da placa. O registro do pedido diz 99,8 × 58,4 mm, mas o contorno do projeto e do Gerber vai de x = -50 a 50 e de y = -33 a 25,6, ou seja, 100,0 × 58,6 mm. Medir quando a placa chegar.
+> **A ser verificada:** a medida da placa. O registro do pedido diz 99,8 × 58,4 mm, mas o contorno do projeto e do Gerber vai de x = -50 a 50 e de y = -33 a 25,6, ou seja, 100,0 × 58,6 mm. A placa já chegou; falta medir.
 
 ## Conferência e pedido
 
@@ -125,7 +125,9 @@ A barra de sensores V1 é a mesma do seguidor, já existente. A espessura dela, 
 
 ![Barra de sensores V1, desenhada a partir do Gerber (cores ilustrativas). O multiplexador fica em cima; os 12 sensores (S0 a S11), embaixo, voltados para a pista.](figuras/barra_v1.png)
 
-> **Pendente:** data de chegada das placas, inspeção visual e fotos da placa (cima e baixo).
+A placa já foi recebida (antes de 10/12/2026).
+
+> **Pendente:** data de chegada, inspeção visual e fotos da placa (cima e baixo).
 
 # Componentes e compras
 
@@ -360,6 +362,7 @@ Ajuste previsto:
 |---|------------|
 | até 15/11/2026 | esquemático e layout no EasyEDA Pro, versões v3 e v4 |
 | 15/11/2026 | Gerber conferido; placa encomendada na JLC, junto com a do Saturn |
+| até 10/12/2026 | placa recebida (data exata a registrar) |
 | 17/11/2026 | firmware adaptado do seguidor e conferido no simulador; peças impressas adaptadas para base de 1,6 mm e para PLA e PETG; conferência 3D da montagem; controle NEC adotado para a partida |
 | 10/12/2026 | repositório organizado; início deste documento, com as figuras da placa, da barra e o diagrama de blocos |
 
@@ -367,8 +370,8 @@ Ajuste previsto:
 
 **Placa e montagem**
 
-- chegada e inspeção das placas;
-- medida da placa: 99,8 × 58,4 mm no registro do pedido, 100,0 × 58,6 mm no contorno do projeto;
+- data de chegada e inspeção da placa (ela já chegou);
+- medida da placa, a ser verificada: 99,8 × 58,4 mm no registro do pedido, 100,0 × 58,6 mm no contorno do projeto;
 - soldagem e montagem;
 - sentido dos motores e da ventoinha.
 

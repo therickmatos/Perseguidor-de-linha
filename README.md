@@ -27,6 +27,7 @@ As duas placas compartilham o circuito, que é baseado no [EVA-RT](https://githu
 - [x] Gerber conferido e **placa encomendada na JLC (15/11/2026)**
 - [x] Firmware (`firmware/perseguidor/`, adaptado do seguidor; compila e passa no simulador, falta testar no robô)
 - [x] Peças para imprimir em PLA e PETG e guia de montagem (`mecânica/`, para base e barra de 1,6 mm; conferido só em 3D)
+- [x] Placa recebida (antes de 10/12/2026; data a registrar). Medida a ser verificada: 99,8 × 58,4 mm no pedido, 100,0 × 58,6 mm no contorno do projeto
 - [ ] Montagem
 - [ ] Teste do sentido dos motores e da ventoinha
 - [ ] Ajuste na pista

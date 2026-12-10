@@ -7,7 +7,7 @@
 - Antes de mudar algo de que o Erick gostou, explicar o que seria alterado. Não decidir pelo Erick.
 
 ## O projeto
-Perseguidor **RUSH - Dreamcast**. É a placa irmã do seguidor RUSH - SATURN (repositório `therickmatos/Seguidor-de-linha`) e foi encomendada junto com ele na JLC em 15/11/2026.
+Perseguidor **RUSH - Dreamcast**. É a placa irmã do seguidor RUSH - SATURN (repositório `therickmatos/Seguidor-de-linha`) e foi encomendada junto com ele na JLC em 15/11/2026. Já chegou (antes de 10/12/2026; data a registrar).
 - O circuito é o do Saturn, sem as abas dos 4 sensores de marca, mais o receptor IR KY-022 (J6) no A5.
 - O circuito é baseado no EVA-RT (EXOTIC TEAM MX, AGPL-3.0). Manter o crédito e a licença em qualquer arquivo derivado.
 - Fluxo: EasyEDA Pro → Gerber → JLC.
@@ -57,7 +57,7 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 ## Documento de confecção (10/12/2026)
 - `documentacao/confeccao.md`: rascunho do processo de confecção, etapa por etapa; o que não foi feito está em `> **Pendente:** ...`. Atualizar quando uma etapa avançar (datas, fotos, medidas, resultados dos testes), sem inventar o que o Erick não informou.
 - Vai para o Overleaf pelo pandoc (comando e regras em `documentacao/README.md`). Sem ≈, −, Ω, →, ≤, ≥, ✓ no texto (o pdfLaTeX não aceita); sem número nos títulos; figuras em `documentacao/figuras/`, com nome sem acento. Depois de mexer, converter e compilar com pdfLaTeX para conferir.
-- Medida da placa a conferir: o pedido registra 99,8 × 58,4 mm, mas o contorno do `.epro` e do Gerber dá 100,0 × 58,6 mm (x de −50 a 50, y de −33 a 25,6). O Erick vai medir.
+- Medida da placa a ser verificada (o Erick pediu para deixar pendente): o pedido registra 99,8 × 58,4 mm, mas o contorno do `.epro` e do Gerber dá 100,0 × 58,6 mm (x de −50 a 50, y de −33 a 25,6). A placa já chegou; falta medir.
 
 ## Formato .epro (para os scripts)
 - É um zip de linhas JSON, com coordenadas em mil (× 0,0254 = mm).

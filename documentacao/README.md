@@ -29,7 +29,7 @@ O corpo precisa, no preâmbulo do modelo, dos pacotes `longtable`, `booktabs`, `
 - **Símbolos:** o pdfLaTeX não aceita ≈, − (sinal de menos), Ω, →, ≤, ≥ nem ✓. Escrever "cerca de", "-", "ohms", e assim por diante. `×`, `±`, `°`, `µ`, `Ø` e `³` funcionam.
 - **Seções:** sem número no título; o LaTeX numera.
 - **Figuras:** em `figuras/`, com nome sem acento e sem espaço. A imagem fica sozinha no parágrafo, e o texto entre colchetes vira a legenda: `![Legenda com ponto final.](figuras/corte_presilha.png)`. Como o LaTeX pode mudar a figura de lugar, o texto não deve dizer "a figura abaixo".
-- **Pendências:** em citação, `> **Pendente:** ...`, dizendo o que registrar (fotos, medidas, datas).
+- **Pendências:** em citação, `> **Pendente:** ...`, dizendo o que registrar (fotos, medidas, datas). O que existe mas falta medir ou conferir fica como `> **A ser verificada:** ...`.
 - **Caminhos do repositório:** entre crases, a partir da raiz. No PDF não viram link.
 - Sem HTML e sem caixas de seleção (`- [ ]`).
 
