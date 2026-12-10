@@ -1,6 +1,6 @@
 # Placa: RUSH - Dreamcast (perseguidor)
 
-Placa encomendada na JLC em 15/11/2026. Baseada no EVA-RT (© EXOTIC TEAM MX, AGPL-3.0), pelo mesmo circuito do seguidor RUSH - SATURN.
+Placa encomendada na JLC em 15/11/2026 e já recebida (antes de 10/12/2026; data a registrar). Baseada no EVA-RT (© EXOTIC TEAM MX, AGPL-3.0), pelo mesmo circuito do seguidor RUSH - SATURN.
 
 ## Arquivos
 | Arquivo | O que é |
@@ -33,6 +33,7 @@ Placa encomendada na JLC em 15/11/2026. Baseada no EVA-RT (© EXOTIC TEAM MX, AG
 ## Conferência (15/11/2026)
 - As 156 vias do `.epro` v4 batem com o arquivo de furação do Gerber final.
 - O Gerber final é igual ao conferido antes do pedido.
+- **A ser verificada (10/12/2026):** a medida da placa. O contorno do `.epro` e do Gerber vai de x = −50 a 50 e de y = −33 a 25,6, ou seja, 100,0 × 58,6 mm, e não 99,8 × 58,4 mm como em "Pedido na JLC". A placa já chegou; falta medir.
 
 ## Depois da montagem
 - **Sentido dos motores, testar com o robô no chão:**

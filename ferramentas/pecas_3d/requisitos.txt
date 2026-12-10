@@ -1,5 +1,6 @@
 numpy
-manifold3d>=3.0
+# 4.0 tirou set_circular_segments; conferido com 3.5.5 (STL iguais aos de mecânica/stl/)
+manifold3d>=3.0,<4
 trimesh
 # so para conferir_montagem.py:
 shapely
