@@ -2,7 +2,7 @@
   perseguidor - firmware do perseguidor de linha RUSH - Dreamcast
   (ATmega328P-AU, 16 MHz)
 
-  Baseado no EVA-RT v1.2.2 (c) 2025 EXOTIC TEAM MX
+  Baseado no EVA-RT v1.2.2 (c) 2025 EXOTIC TEAM MX, licenca AGPL-3.0
   https://github.com/EXOTIC-TEAM-MX/EVA-RT
   Adaptado do firmware do seguidor RUSH - SATURN (therickmatos/Seguidor-de-linha):
   o mesmo controle, sem os sensores de marca e com o modulo de inicio por IR.

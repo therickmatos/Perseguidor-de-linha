@@ -6,3 +6,8 @@ desktop.ini
 # testes do firmware compilados
 firmware/testes/sim
 firmware/testes/teste_ir
+# arquivos auxiliares do LaTeX, se o documento for compilado aqui
+documentacao/*.aux
+documentacao/*.log
+documentacao/*.out
+documentacao/*.toc

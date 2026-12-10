@@ -14,7 +14,7 @@ Adaptado de `ferramentas/pecas_3d/` do repositório do seguidor. Monta `mecânic
 
 As peças paramétricas são derivadas das peças do EVA-RT (© EXOTIC TEAM MX, AGPL-3.0). Guia de impressão e montagem em `mecânica/README.md`.
 
-Dependências: `pip install -r ferramentas/pecas_3d/requisitos.txt`.
+Dependências: `pip install -r ferramentas/pecas_3d/requisitos.txt`. O `manifold3d` tem de ser anterior à 4.0, que tirou uma função usada pelo `gerar_pecas.py` (conferido com a 3.5.5: os STL saem iguais aos de `mecânica/stl/`).
 
 - `gerar_pecas.py` — peças paramétricas (espessura da placa, distância vareta–parafuso, folgas, assento). Antes de gravar, reconstrói o `sensor_sledge` e o `barilla_clamp` originais com os mesmos parâmetros e compara com os STL do EVA-RT: tem de dar "reconstrucao confere". A pasta de cada STL vem do conjunto `PLA` (o resto vai para `PETG/`).
 - `conferir_montagem.py` — monta em 3D a base (lida do `.epro` do Dreamcast), a V1 (lida do Gerber em `hardware/barra_v1/`), varetas, presilhas, bloco, carcaça, patim, parafusos, placa de sucção, o KY-022 e os componentes da face de baixo. Lista interferências, folgas, vias sob as cabeças de parafuso e a altura até a pista, e desenha as figuras de `mecânica/conferencia/`. A única interferência aceita é a da parede da presilha na borda da base (0,05 mm, como no EVA-RT).

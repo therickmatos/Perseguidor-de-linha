@@ -26,6 +26,7 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 | `mecânica/` | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`, por filamento), guia de montagem, figuras e relatório da conferência 3D |
 | `ferramentas/bom_epro.py` | BOM a partir do `.epro` |
 | `ferramentas/pecas_3d/` | gera `mecânica/stl/` e faz a conferência 3D (lê o `.epro` e o Gerber da V1) |
+| `documentacao/` | `confeccao.md` (processo de confecção, vai virar PDF no Overleaf) e as figuras dele |
 | `referencias/` | regulamento do TRIF 2026 e a parte do EVA-RT que as ferramentas leem |
 | `historico/` | branches antigos no GitHub e o que cada um tem |
 
@@ -48,8 +49,13 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 - O Erick tem só PLA e PETG (sem filamento com fibra de carbono). PETG em tudo, menos aro, apoio da bateria e bucha (PLA). Quem decide a pasta é o conjunto `PLA` em `gerar_pecas.py`.
 - Barra a 63,14 mm entre furos (L = 107,1 mm), ajustável na vareta. Barra a 3,4 mm da pista; cabeças de parafuso a 0,6–0,8 mm (pneu de ~22 mm, não medido).
 - J3 (gravação, embaixo): barra de pinos reta deitada, parte preta encostada na borda de trás (y = −30), ~0,8 mm da pista.
+- Ferramentas 3D: `manifold3d` abaixo da 4.0 (a 4.0 tirou `set_circular_segments`); com a 3.5.5 os STL saem iguais aos versionados.
 - Conferência: `gerar_pecas.py` tem de dar "reconstrucao confere"; no `conferir_montagem.py` a única interferência aceita é a da parede da presilha na borda (0,05 mm).
 - Nada foi impresso nem testado fisicamente.
+
+## Documento de confecção (10/12/2026)
+- `documentacao/confeccao.md`: rascunho do processo de confecção, etapa por etapa; o que não foi feito está em `> **Pendente:** ...`. Atualizar quando uma etapa avançar (datas, fotos, medidas, resultados dos testes), sem inventar o que o Erick não informou.
+- Vai para o Overleaf pelo pandoc (comando e regras em `documentacao/README.md`). Sem ≈, −, Ω, →, ≤, ≥, ✓ no texto (o pdfLaTeX não aceita); sem número nos títulos; figuras em `documentacao/figuras/`, com nome sem acento. Depois de mexer, converter e compilar com pdfLaTeX para conferir.
 
 ## Formato .epro (para os scripts)
 - É um zip de linhas JSON, com coordenadas em mil (× 0,0254 = mm).
