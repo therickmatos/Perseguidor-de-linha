@@ -45,7 +45,7 @@ Para gerar arquivos, documentar e consultar:
 
 | Pasta | Conteúdo |
 |---|---|
-| [`ferramentas/`](ferramentas/README.md) | `pecas_3d/` (gera os STL de `mecânica/` e faz a conferência 3D) e `bom_epro.py` (BOM a partir do `.epro`) |
+| [`ferramentas/`](ferramentas/README.md) | `pecas_3d/` (gera os STL de `mecânica/` e faz a conferência 3D), `bom_epro.py` (BOM a partir do `.epro`) e `figuras_documentacao.py` (figuras do documento de confecção) |
 | [`documentacao/`](documentacao/README.md) | processo de confecção do robô (`confeccao.md`), que vai virar PDF no Overleaf, e as figuras dele |
 | [`referencias/`](referencias/README.md) | regulamento do TRIF 2026 e a parte do EVA-RT que as ferramentas leem (STL e Gerber da barra VISION) |
 | [`historico/`](historico/README.md) | branches antigos no GitHub e o que cada um tem |

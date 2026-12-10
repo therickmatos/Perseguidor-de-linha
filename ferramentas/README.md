@@ -5,6 +5,12 @@
 python3 ferramentas/bom_epro.py "hardware/placa_base/ProPrj_RUSH - Dreamcast - v4_2026-11-15.epro" hardware/placa_base/BOM_v4.csv
 ```
 
+## figuras_documentacao.py — figuras do documento de confecção
+```bash
+python3 ferramentas/figuras_documentacao.py
+```
+Desenha em `documentacao/figuras/` a placa base e a barra V1 a partir dos Gerber (face de cima e de baixo, cores ilustrativas) e o diagrama de blocos da eletrônica. Usa só shapely e matplotlib (as mesmas de `pecas_3d/requisitos.txt`). As ligações do diagrama estão escritas no script e foram conferidas na netlist do `.epro` do v4: numa versão nova da placa, conferir de novo.
+
 ## pecas_3d/ — peças impressas
 Adaptado de `ferramentas/pecas_3d/` do repositório do seguidor. Monta `mecânica/stl/`, separado por filamento em `mecânica/stl/PETG/` e `mecânica/stl/PLA/`:
 - o patim da barra V1 (igual ao do seguidor);

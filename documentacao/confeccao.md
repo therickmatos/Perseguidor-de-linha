@@ -1,7 +1,7 @@
 ---
 title: "Perseguidor de linha RUSH - Dreamcast"
 subtitle: "Processo de confecção"
-author: "Erick (IFSP)"
+author: "Erick Matos (IFSP, câmpus São Paulo)"
 date: "Rascunho de 10/12/2026"
 lang: pt-BR
 ---
@@ -40,7 +40,7 @@ Antes do projeto, as regras foram lidas para saber o que pesa no robô. A tabela
 
 | Regra | O que exige | Como o projeto atende |
 |------|---------------------------|---------------------------|
-| 3.2 | até 200 mm de largura, 300 mm de comprimento e 200 mm de altura | base de 99,8 mm de largura e barra a 107 mm do eixo das rodas: bem dentro do limite (medir no robô montado) |
+| 3.2 | até 200 mm de largura, 300 mm de comprimento e 200 mm de altura | base de cerca de 100 mm de largura e barra a 107 mm do eixo das rodas: bem dentro do limite (medir no robô montado) |
 | 3.3 | sucção permitida, dentro das dimensões | ventoinha sobre a base, com placa de sucção por baixo |
 | 3.1.1 e 6.4 | partida e parada pelo módulo de partida, sem contato físico e sem tempo de segurança | receptor IR na placa; o robô sai no primeiro ciclo depois do comando |
 | 6.5 | robô que não para com o comando de parada é eliminado | parada com freio curto, a testar antes de competir |
@@ -66,6 +66,8 @@ O robô tem tração diferencial, com as rodas atrás, e uma ventoinha no centro
 | Alimentação | bateria LiPo 2S pelo conector XT30; regulador 78M05 |
 | Interface | 2 botões, 3 LEDs de estado, console serial (J3) ou Bluetooth HC-05 (J4) |
 | Estrutura | base de FR-4 de 1,6 mm; varetas de carbono de 3 mm; peças impressas em PETG e PLA |
+
+![Diagrama de blocos da eletrônica, com os pinos do ATmega328P usados em cada ligação, conferidos na lista de ligações (netlist) do projeto da placa. Barra, receptor IR e HC-05 são alimentados em +5 V.](figuras/diagrama_blocos.png)
 
 ![Vista de cima da montagem, desenhada pela conferência 3D: base, varetas, presilhas, blocos da transversal, carcaça da ventoinha, patins e barra V1.](figuras/montagem_vista_de_cima.png)
 
@@ -102,6 +104,10 @@ O esquemático e a placa foram feitos no EasyEDA Pro: 2 camadas, 99,8 × 58,4 mm
 
 O projeto da v4 está em `hardware/placa_base/ProPrj_RUSH - Dreamcast - v4_2026-11-15.epro`.
 
+![Placa base v4, desenhada a partir do Gerber enviado à JLC (cores ilustrativas). A face de baixo aparece como vista por baixo: J3 deitado na borda de trás, J5 (ICSP), D1 e os resistores R20 a R22 do Bluetooth.](figuras/placa_base_v4.png)
+
+> **Pendente:** conferir a medida da placa. O registro do pedido diz 99,8 × 58,4 mm, mas o contorno do projeto e do Gerber vai de x = -50 a 50 e de y = -33 a 25,6, ou seja, 100,0 × 58,6 mm. Medir quando a placa chegar.
+
 ## Conferência e pedido
 
 Antes do pedido, as 156 vias do projeto foram comparadas com o arquivo de furação do Gerber, e o Gerber final foi comparado com o que tinha sido conferido. As duas comparações bateram.
@@ -116,6 +122,8 @@ A placa foi encomendada na JLC em 15/11/2026, junto com a do Saturn, com estas o
 O Gerber enviado está na pasta `hardware/placa_base/gerber/`.
 
 A barra de sensores V1 é a mesma do seguidor, já existente. A espessura dela, que o Gerber não informa, foi medida: 1,6 mm. O Gerber está em `hardware/barra_v1/`.
+
+![Barra de sensores V1, desenhada a partir do Gerber (cores ilustrativas). O multiplexador fica em cima; os 12 sensores (S0 a S11), embaixo, voltados para a pista.](figuras/barra_v1.png)
 
 > **Pendente:** data de chegada das placas, inspeção visual e fotos da placa (cima e baixo).
 
@@ -353,13 +361,14 @@ Ajuste previsto:
 | até 15/11/2026 | esquemático e layout no EasyEDA Pro, versões v3 e v4 |
 | 15/11/2026 | Gerber conferido; placa encomendada na JLC, junto com a do Saturn |
 | 17/11/2026 | firmware adaptado do seguidor e conferido no simulador; peças impressas adaptadas para base de 1,6 mm e para PLA e PETG; conferência 3D da montagem; controle NEC adotado para a partida |
-| 10/12/2026 | repositório organizado; início deste documento |
+| 10/12/2026 | repositório organizado; início deste documento, com as figuras da placa, da barra e o diagrama de blocos |
 
 # Pendências
 
 **Placa e montagem**
 
 - chegada e inspeção das placas;
+- medida da placa: 99,8 × 58,4 mm no registro do pedido, 100,0 × 58,6 mm no contorno do projeto;
 - soldagem e montagem;
 - sentido dos motores e da ventoinha.
 
@@ -387,6 +396,7 @@ Ajuste previsto:
 | lista de componentes | Python 3 (`ferramentas/bom_epro.py`) |
 | peças impressas e conferência 3D | Python 3 com numpy, manifold3d, trimesh, shapely e matplotlib (`ferramentas/pecas_3d/`) |
 | firmware | IDE do Arduino; g++ para o simulador e o teste do IR; simavr para o tempo de ciclo |
+| figuras deste documento | Python 3 com shapely e matplotlib (`ferramentas/figuras_documentacao.py`) |
 | este documento | Markdown, convertido para LaTeX com pandoc |
 
 # Créditos e licença

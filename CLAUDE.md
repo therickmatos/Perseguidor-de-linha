@@ -25,6 +25,7 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 | `firmware/testes/` | `sim.cpp` (controle no PC) e `teste_ir.cpp` (decodificadores RC5 e NEC) |
 | `mecânica/` | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`, por filamento), guia de montagem, figuras e relatório da conferência 3D |
 | `ferramentas/bom_epro.py` | BOM a partir do `.epro` |
+| `ferramentas/figuras_documentacao.py` | figuras da placa, da barra e diagrama de blocos para `documentacao/figuras/` |
 | `ferramentas/pecas_3d/` | gera `mecânica/stl/` e faz a conferência 3D (lê o `.epro` e o Gerber da V1) |
 | `documentacao/` | `confeccao.md` (processo de confecção, vai virar PDF no Overleaf) e as figuras dele |
 | `referencias/` | regulamento do TRIF 2026 e a parte do EVA-RT que as ferramentas leem |
@@ -56,6 +57,7 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 ## Documento de confecção (10/12/2026)
 - `documentacao/confeccao.md`: rascunho do processo de confecção, etapa por etapa; o que não foi feito está em `> **Pendente:** ...`. Atualizar quando uma etapa avançar (datas, fotos, medidas, resultados dos testes), sem inventar o que o Erick não informou.
 - Vai para o Overleaf pelo pandoc (comando e regras em `documentacao/README.md`). Sem ≈, −, Ω, →, ≤, ≥, ✓ no texto (o pdfLaTeX não aceita); sem número nos títulos; figuras em `documentacao/figuras/`, com nome sem acento. Depois de mexer, converter e compilar com pdfLaTeX para conferir.
+- Medida da placa a conferir: o pedido registra 99,8 × 58,4 mm, mas o contorno do `.epro` e do Gerber dá 100,0 × 58,6 mm (x de −50 a 50, y de −33 a 25,6). O Erick vai medir.
 
 ## Formato .epro (para os scripts)
 - É um zip de linhas JSON, com coordenadas em mil (× 0,0254 = mm).
