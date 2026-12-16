@@ -1,6 +1,16 @@
 numpy
-manifold3d>=3.0
+# o manifold3d 4.0 nao tem mais set_circular_segments (usado em gerar_pecas.py)
+manifold3d>=3.0,<4
 trimesh
 # so para conferir_montagem.py:
 shapely
 matplotlib
+# so para modelo_3d.py (preview 3D: textura do Gerber e modelos STEP do KiCad):
+gerbonara
+cairosvg
+cascadio
+scipy
+networkx
+# so para figuras_3d.py (figuras do preview; depois rodar `playwright install chromium`):
+playwright
+pillow

@@ -6,3 +6,5 @@ desktop.ini
 # testes do firmware compilados
 firmware/testes/sim
 firmware/testes/teste_ir
+# modelos 3D do KiCad baixados pelo modelo_3d.py
+ferramentas/pecas_3d/modelos_kicad/

@@ -16,6 +16,7 @@ As duas placas compartilham o circuito, que é baseado no [EVA-RT](https://githu
 | imprimir as peças (STL e material de cada uma: PLA ou PETG) | [`mecânica/stl/`](mecânica/stl/) e [`mecânica/README.md`](mecânica/README.md#o-que-imprimir) |
 | comprar parafusos, varetas e rolamentos | [`mecânica/README.md`, "Ferragens"](mecânica/README.md#ferragens) |
 | montar o robô | [`mecânica/README.md`, "Ordem de montagem"](mecânica/README.md#ordem-de-montagem) |
+| ver o robô montado em 3D (apresentação) | [`mecânica/preview_3d/`](mecânica/preview_3d/README.md) |
 | gravar e ajustar o firmware | [`firmware/README.md`](firmware/README.md#gravar) |
 | configurar o módulo de início IR (controle NEC ou RC5, KY-022 na J6) | [`firmware/README.md`, "Módulo de início (IR)"](firmware/README.md#módulo-de-início-ir) |
 | ler o regulamento | [`referencias/TRIF 2026 - Perseguidor de Linha.pdf`](referencias/TRIF%202026%20-%20Perseguidor%20de%20Linha.pdf) |
@@ -36,14 +37,14 @@ Em uso na montagem e na pista:
 | Pasta | Conteúdo |
 |---|---|
 | [`hardware/`](hardware/placa_base/README.md) | `placa_base/`: **placa encomendada** (`.epro` do v4, Gerber, BOM). `barra_v1/`: Gerber da barra de sensores (12 QRE1113, 1,6 mm), a mesma do seguidor |
-| [`mecânica/`](mecânica/README.md) | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`), material, parafusos, ordem de montagem e conferência 3D (base e barra de 1,6 mm) |
+| [`mecânica/`](mecânica/README.md) | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`), material, parafusos, ordem de montagem, conferência 3D (base e barra de 1,6 mm) e o preview 3D do robô montado (`mecânica/preview_3d/`) |
 | [`firmware/`](firmware/README.md) | `perseguidor/` (firmware do robô, com largada e parada pelo módulo de início IR), `testes/` (simulador do controle e teste do IR no PC) |
 
 Para gerar arquivos e para consulta:
 
 | Pasta | Conteúdo |
 |---|---|
-| [`ferramentas/`](ferramentas/README.md) | `pecas_3d/` (gera os STL de `mecânica/` e faz a conferência 3D) e `bom_epro.py` (BOM a partir do `.epro`) |
+| [`ferramentas/`](ferramentas/README.md) | `pecas_3d/` (gera os STL de `mecânica/`, faz a conferência 3D e o preview 3D) e `bom_epro.py` (BOM a partir do `.epro`) |
 | [`referencias/`](referencias/README.md) | regulamento do TRIF 2026 e a parte do EVA-RT que as ferramentas leem (STL e Gerber da barra VISION) |
 | [`historico/`](historico/README.md) | branches antigos no GitHub e o que cada um tem |
 

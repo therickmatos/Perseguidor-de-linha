@@ -12,6 +12,7 @@ Peças do EVA-RT (© EXOTIC TEAM MX, AGPL-3.0) adaptadas à placa encomendada, *
 | [Por que as peças mudaram](#por-que-as-peças-mudaram) | base de 1,6 mm e PLA/PETG |
 | [Conferência 3D](#conferência-3d) | folgas, vias e altura de cada peça até a pista |
 | [Não conferido](#não-conferido) | o que ainda falta medir ou testar |
+| [`preview_3d/`](preview_3d/README.md) | o robô montado em 3D, para apresentação (modelo, visualizador e as 4 vistas) |
 
 Os STL são gerados por `ferramentas/pecas_3d/gerar_pecas.py`; os do EVA-RT são cópias sem alteração de `referencias/eva-rt/3d_models/`. A análise completa do suporte da barra (feita para o Saturn, com a mesma presilha de trás e o mesmo patim) está no [`SUPORTE_BARRA_V1.md` do seguidor](https://github.com/therickmatos/Seguidor-de-linha/blob/main/mec%C3%A2nica/SUPORTE_BARRA_V1.md).
 

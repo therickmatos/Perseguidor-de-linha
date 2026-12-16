@@ -23,9 +23,9 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 | `hardware/barra_v1/` | Gerber da barra V1 (a mesma do seguidor) |
 | `firmware/perseguidor/` | firmware (Arduino, ATmega328P), adaptado de `firmware/seguidor/` do repositório do seguidor |
 | `firmware/testes/` | `sim.cpp` (controle no PC) e `teste_ir.cpp` (decodificadores RC5 e NEC) |
-| `mecânica/` | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`, por filamento), guia de montagem, figuras e relatório da conferência 3D |
+| `mecânica/` | STL para imprimir (`mecânica/stl/PETG/` e `mecânica/stl/PLA/`, por filamento), guia de montagem, figuras e relatório da conferência 3D, preview 3D do robô montado (`mecânica/preview_3d/`) |
 | `ferramentas/bom_epro.py` | BOM a partir do `.epro` |
-| `ferramentas/pecas_3d/` | gera `mecânica/stl/` e faz a conferência 3D (lê o `.epro` e o Gerber da V1) |
+| `ferramentas/pecas_3d/` | gera `mecânica/stl/` e faz a conferência 3D (lê o `.epro` e o Gerber da V1); `modelo_3d.py` e `figuras_3d.py` fazem o preview 3D |
 | `referencias/` | regulamento do TRIF 2026 e a parte do EVA-RT que as ferramentas leem |
 | `historico/` | branches antigos no GitHub e o que cada um tem |
 
@@ -49,6 +49,7 @@ Branch principal: `main`. Os branches antigos e o que cada um tem estão listado
 - Barra a 63,14 mm entre furos (L = 107,1 mm), ajustável na vareta. Barra a 3,4 mm da pista; cabeças de parafuso a 0,6–0,8 mm (pneu de ~22 mm, não medido).
 - J3 (gravação, embaixo): barra de pinos reta deitada, parte preta encostada na borda de trás (y = −30), ~0,8 mm da pista.
 - Conferência: `gerar_pecas.py` tem de dar "reconstrucao confere"; no `conferir_montagem.py` a única interferência aceita é a da parede da presilha na borda (0,05 mm).
+- Preview 3D (16/12/2026) em `mecânica/preview_3d/`, adaptado do seguidor (`modelo_3d.py` + `figuras_3d.py`). Ilustrativos: rodas e engrenagem (as do seguidor), lado do receptor do KY-022 (`KY022_PARA_FORA`) e cores. Nas caixas de redução entra só a cabeça do parafuso: no `gearbox.stl` do EVA-RT a porca M2 não cabe em cima do pé (o reforço fecha 1,5 mm acima dele, a parede fica a 1,95 mm do furo); o seguidor resolveu com uma caixa com rasgo (branch claude/nice-wright-ktlm40 do repositório do seguidor). Ainda não corrigido aqui.
 - Nada foi impresso nem testado fisicamente.
 
 ## Formato .epro (para os scripts)
